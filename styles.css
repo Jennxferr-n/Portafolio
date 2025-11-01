@@ -119,7 +119,7 @@ body{
   border:1px solid rgba(255,255,255,0.04);
 }
 .btn-primary{
-  background:linear-gradient(90deg,var(--accent),#ffb670);
+  background:linear-gradient(90deg,var(--accent),#afd6e9);
   color:#04243b;
   box-shadow:0 6px 20px rgba(255,193,88,0.12);
 }
